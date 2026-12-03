@@ -1,0 +1,8 @@
+{
+  "options": [
+    "sev1",
+    "sev2",
+    "sev3"
+  ],
+  "chosen": "sev2"
+}
